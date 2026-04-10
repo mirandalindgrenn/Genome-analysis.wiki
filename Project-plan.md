@@ -5,7 +5,8 @@ The aim of this project is to practice some common bioinformatic methods, such a
 
 
 ## Data and samples
-
+In this project a genome assemply will be performed, followed by polishing, scaffolding and differential expression.
+### Table 1. Overview of type of data and techniques
 | Data type | Read type | Used in |
 |----------|----------|--------|
 | DNA | Nanopore (long reads) | Genome assembly |
@@ -16,9 +17,9 @@ The aim of this project is to practice some common bioinformatic methods, such a
 
 ## Workflow
 
-The project follows a bioinformatic pipeline from raw data to biological interpretation.
+The project follows a bioinformatic pipeline from raw data to biological interpretation. Some of the analyses are expected to take a long time to run so time managment will be crucial to be able to meet all deadlines. 
 
-### Table 1. Overview of pipeline
+### Table 2. Overview of pipeline
 
 | Step | Description | Software |
 |------|------------|----------|
