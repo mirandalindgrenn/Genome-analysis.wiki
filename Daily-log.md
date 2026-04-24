@@ -1,1 +1,29 @@
-daily log
+Daily log
+
+
+9 april
+Started project plan
+
+10 april
+Finished and subitted project plan
+
+13 april 
+Created github repository, structured up my UPPMAX with folders code, analyses and data
+
+16 april
+Created and submitted fastqc and fastqc trim. Created and submitted Flye
+
+17 april
+Created and submitted pilon.
+
+19 april
+Created and submitted BUSCO and Quast. Noticed very low results on the analyses
+
+22 april
+Restarted Flye due to low quality data, traced error back to flye
+
+23 april
+Restarted Pilon on new Flye-files. Presented results from flye and Pilon in wiki. 
+
+24 april
+Started busco and quast. When they were finished, started Repeatmasker. Collected results and presented them in GitHUb wiki
