@@ -26,4 +26,4 @@ Restarted Flye due to low quality data, traced error back to flye
 Restarted Pilon on new Flye-files. Presented results from flye and Pilon in wiki. 
 
 24 april
-Started busco and quast. When they were finished, started Repeatmasker. Collected results and presented them in GitHUb wiki
+Started busco and quast. When they were finished, started Repeatmasker. Collected results and presented them in GitHUb wiki. Started braker3
