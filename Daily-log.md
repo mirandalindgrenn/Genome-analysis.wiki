@@ -27,3 +27,9 @@ Restarted Pilon on new Flye-files. Presented results from flye and Pilon in wiki
 
 24 april
 Started busco and quast. When they were finished, started Repeatmasker. Collected results and presented them in GitHUb wiki. Started braker3
+
+25 april
+Braker3 finished, reported results. Did BUSCO on Braker 3. Created script for eggnog and started the script. 
+
+27 april
+started creating script for featurecounts. 
