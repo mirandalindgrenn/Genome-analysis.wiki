@@ -32,4 +32,15 @@ Started busco and quast. When they were finished, started Repeatmasker. Collecte
 Braker3 finished, reported results. Did BUSCO on Braker 3. Created script for eggnog and started the script. 
 
 27 april
-started creating script for featurecounts. 
+started creating script for featurecounts. Ran featurecounts
+
+28 april
+Mandatory lab session. Updated TA on progress
+
+5 may
+Started writing DESeq2 script in R
+
+11 may
+Finished DESeq2 run. Started analysing results and making a plan on what to include in the wiki and presentation
+
+13 may
