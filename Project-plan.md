@@ -32,7 +32,7 @@ The project follows a bioinformatic pipeline from raw data to biological interpr
 | 3. Polishing | Error correction using short reads | Pilon |
 | 4. Assembly evaluation | Quality assessment | BUSCO, QUAST |
 | 5. Repeat masking | Masking repetitive elements before annotation | RepeatMasker |
-| 6. Annotation | Gene prediction and functional annotation | BRAKER3, eggNOG |
+| 6. Annotation | Gene prediction and functional annotation | BRAKER3, eggNOG, HISAT2 |
 | 7. Expression analysis | RNA-seq mapping, read counting and DE analysis |  featureCounts, DESeq2 |
 
 
