@@ -35,6 +35,8 @@ The project follows a bioinformatic pipeline from raw data to biological interpr
 | 6. Annotation | Gene prediction and functional annotation | BRAKER3, eggNOG, HISAT2 |
 | 7. Expression analysis | RNA-seq mapping, read counting and DE analysis |  featureCounts, DESeq2 |
 
+![Pipeline overview](https://github.com/mirandalindgrenn/Genome-analysis/blob/main/figures/pipeline.png?raw=true)
+**Figure 1.** Pipeline overview
 
 ### Data Management
 The project will run on UPPMAX, where there is a limit on the storage. I will therefore try to keep it to a minimum and be careful with the use of storage. Symbolic links will be used instead of copying raw data, large files will be compressed, and unnecessary intermediate files will be removed.
