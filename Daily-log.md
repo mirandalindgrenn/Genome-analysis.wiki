@@ -44,3 +44,13 @@ Started writing DESeq2 script in R
 Finished DESeq2 run. Started analysing results and making a plan on what to include in the wiki and presentation
 
 13 may
+Created plots
+
+19 may
+Started biological interpretation
+
+21
+Finalized BI
+
+22
+Started on presentation. Redid volcano plots and heat map with gene names. Finalized github
